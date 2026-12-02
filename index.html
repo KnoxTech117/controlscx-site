@@ -1,40 +1,114 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>ControlsCx</title>
-  <meta name="description" content="Install and checkout tracking for BAS controls.">
-  <meta name="theme-color" content="#153d42">
-  <link rel="icon" type="image/png" sizes="32x32" href="favicon-32.png">
-  <link rel="apple-touch-icon" href="apple-touch-icon.png">
-  <style>
-    :root{--ink:#153d42;--teal:#126e64;--text:#1f2f31;--muted:#4b5b58;--page:#f3f5f3;--card:#fff;--line:#dce4e0;--lime:#A3E635;--lime-ink:#1A2A05}
-    @media (prefers-color-scheme:dark){:root{--text:#e3ebe8;--muted:#c9d5d2;--page:#0f191a;--card:#182628;--line:#33464a}}
-    *{box-sizing:border-box}
-    body{margin:0;min-height:100vh;display:flex;flex-direction:column;font:18px/1.5 system-ui,-apple-system,"Segoe UI",sans-serif;color:var(--text);background:var(--page)}
-    header{background:var(--ink);color:#fff;padding:16px 24px;display:flex;align-items:center;gap:12px}
-    .mark{display:grid;place-items:center;width:44px;height:44px;border-radius:10px;background:var(--lime);color:var(--lime-ink);font-weight:800;font-size:17px;letter-spacing:.5px}
-    .name{font-size:24px;font-weight:400;letter-spacing:-.3px}.name b{font-weight:800;color:var(--lime)}
-    main{flex:1;display:flex;align-items:center;justify-content:center;padding:32px 20px}
-    .card{max-width:560px;width:100%;background:var(--card);border:1px solid var(--line);border-radius:14px;padding:36px 28px;text-align:center}
-    h1{margin:0 0 10px;font-size:34px;letter-spacing:-.5px}
-    p{margin:0 0 24px;color:var(--muted)}
-    .button{display:inline-flex;align-items:center;justify-content:center;min-height:52px;padding:12px 28px;border-radius:9px;background:var(--teal);color:#fff;font-weight:700;text-decoration:none;font-size:18px}
-    .button:focus-visible,a:focus-visible{outline:3px solid #ddac38;outline-offset:3px}
-    footer{padding:20px;text-align:center;color:var(--muted);font-size:16px}
-    footer a{color:var(--text);display:inline-block;min-height:48px;line-height:48px}
-  </style>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ControlsCx — install and checkout tracking for controls contractors</title>
+<meta name="description" content="Install and checkout tracking for building automation controls contractors. Website in progress.">
+<meta name="theme-color" content="#153d42">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%23A3E635'/%3E%3Ctext x='32' y='42' font-family='Arial,sans-serif' font-weight='800' font-size='28' text-anchor='middle' fill='%231A2A05'%3ECx%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&amp;family=IBM+Plex+Sans:wght@400;500;600;700;800&amp;display=swap">
+<style>body{margin:0;background:#0f191a}</style>
 </head>
 <body>
-  <header><span class="mark" aria-hidden="true">Cx</span><span class="name">Controls<b>Cx</b></span></header>
-  <main>
-    <section class="card">
-      <h1>ControlsCx</h1>
-      <p>Install and checkout tracking for BAS controls.</p>
-      <a class="button" href="https://app.controlscx.com">Sign in</a>
-    </section>
-  </main>
-  <footer>Questions? <a href="mailto:support@controlscx.com">support@controlscx.com</a></footer>
+<div style="position: relative; min-height: 100vh; box-sizing: border-box; display: flex; flex-direction: column; background: #0f191a; color: #e3ebe8; font-family: 'IBM Plex Sans', system-ui, sans-serif; overflow: hidden">
+<svg aria-hidden="true" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMin slice" style="position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none" fill="none" stroke="#e3ebe8" stroke-width="1.2">
+<rect x="1268" y="96" width="12" height="640" rx="2" stroke-opacity="0.07"></rect>
+<rect x="1222" y="120" width="104" height="44" rx="4" stroke-opacity="0.09"></rect>
+<circle cx="1246" cy="142" r="9" stroke-opacity="0.09"></circle><path d="M1240 148L1252 136" stroke-opacity="0.09"></path>
+<circle cx="1302" cy="142" r="9" stroke-opacity="0.09"></circle><path d="M1296 148L1308 136" stroke-opacity="0.09"></path>
+<rect x="1222" y="180" width="104" height="44" rx="4" stroke-opacity="0.09"></rect>
+<circle cx="1246" cy="202" r="9" stroke-opacity="0.09"></circle><path d="M1240 208L1252 196" stroke-opacity="0.09"></path>
+<circle cx="1302" cy="202" r="9" stroke-opacity="0.09"></circle><path d="M1296 208L1308 196" stroke-opacity="0.09"></path>
+<rect x="1222" y="240" width="104" height="44" rx="4" stroke-opacity="0.09"></rect>
+<circle cx="1246" cy="262" r="9" stroke-opacity="0.09"></circle><path d="M1240 268L1252 256" stroke-opacity="0.09"></path>
+<circle cx="1302" cy="262" r="9" stroke-opacity="0.09"></circle><path d="M1296 268L1308 256" stroke-opacity="0.09"></path>
+<rect x="1222" y="300" width="104" height="44" rx="4" stroke-opacity="0.09"></rect>
+<circle cx="1246" cy="322" r="9" stroke-opacity="0.09"></circle><path d="M1240 328L1252 316" stroke-opacity="0.09"></path>
+<circle cx="1302" cy="322" r="9" stroke-opacity="0.09"></circle><path d="M1296 328L1308 316" stroke-opacity="0.09"></path>
+<rect x="1222" y="360" width="104" height="44" rx="4" stroke-opacity="0.09"></rect>
+<circle cx="1246" cy="382" r="9" stroke-opacity="0.09"></circle><path d="M1240 388L1252 376" stroke-opacity="0.09"></path>
+<circle cx="1302" cy="382" r="9" stroke-opacity="0.09"></circle><path d="M1296 388L1308 376" stroke-opacity="0.09"></path>
+<rect x="1222" y="420" width="104" height="44" rx="4" stroke-opacity="0.09"></rect>
+<circle cx="1246" cy="442" r="9" stroke-opacity="0.09"></circle><path d="M1240 448L1252 436" stroke-opacity="0.09"></path>
+<circle cx="1302" cy="442" r="9" stroke-opacity="0.09"></circle><path d="M1296 448L1308 436" stroke-opacity="0.09"></path>
+<rect x="1222" y="480" width="104" height="44" rx="4" stroke-opacity="0.09"></rect>
+<circle cx="1246" cy="502" r="9" stroke-opacity="0.09"></circle><path d="M1240 508L1252 496" stroke-opacity="0.09"></path>
+<circle cx="1302" cy="502" r="9" stroke-opacity="0.09"></circle><path d="M1296 508L1308 496" stroke-opacity="0.09"></path>
+<rect x="1222" y="540" width="104" height="44" rx="4" stroke-opacity="0.09"></rect>
+<circle cx="1246" cy="562" r="9" stroke-opacity="0.09"></circle><path d="M1240 568L1252 556" stroke-opacity="0.09"></path>
+<circle cx="1302" cy="562" r="9" stroke-opacity="0.09"></circle><path d="M1296 568L1308 556" stroke-opacity="0.09"></path>
+<rect x="1222" y="600" width="104" height="44" rx="4" stroke-opacity="0.09"></rect>
+<circle cx="1246" cy="622" r="9" stroke-opacity="0.09"></circle><path d="M1240 628L1252 616" stroke-opacity="0.09"></path>
+<circle cx="1302" cy="622" r="9" stroke-opacity="0.09"></circle><path d="M1296 628L1308 616" stroke-opacity="0.09"></path>
+<rect x="1222" y="660" width="104" height="44" rx="4" stroke-opacity="0.09"></rect>
+<circle cx="1246" cy="682" r="9" stroke-opacity="0.09"></circle><path d="M1240 688L1252 676" stroke-opacity="0.09"></path>
+<circle cx="1302" cy="682" r="9" stroke-opacity="0.09"></circle><path d="M1296 688L1308 676" stroke-opacity="0.09"></path>
+</svg>
+<svg aria-hidden="true" viewBox="0 0 1440 900" preserveAspectRatio="xMaxYMin slice" style="position: absolute; inset: 0; width: 100%; height: 100%; z-index: 0; pointer-events: none" fill="none" stroke="#e3ebe8" stroke-width="1.2">
+<path d="M1222 142H980V40" stroke-opacity="0.06"></path>
+<path d="M1326 142H1360V0" stroke-opacity="0.05"></path>
+<path d="M1222 202H900V180" stroke-opacity="0.06"></path>
+<path d="M1326 202H1366V900" stroke-opacity="0.05"></path>
+<path d="M1222 262H1040V300" stroke-opacity="0.06"></path>
+<path d="M1326 262H1372V0" stroke-opacity="0.05"></path>
+<path d="M1222 322H860V420" stroke-opacity="0.06"></path>
+<path d="M1326 322H1378V900" stroke-opacity="0.05"></path>
+<path d="M1222 382H1000V560" stroke-opacity="0.06"></path>
+<path d="M1326 382H1384V0" stroke-opacity="0.05"></path>
+<path d="M1222 442H920V680" stroke-opacity="0.06"></path>
+<path d="M1326 442H1390V900" stroke-opacity="0.05"></path>
+<path d="M1222 502H1080V820" stroke-opacity="0.06"></path>
+<path d="M1326 502H1396V0" stroke-opacity="0.05"></path>
+<path d="M1222 562H820V860" stroke-opacity="0.06"></path>
+<path d="M1326 562H1402V900" stroke-opacity="0.05"></path>
+<path d="M1222 622H960V900" stroke-opacity="0.06"></path>
+<path d="M1326 622H1408V0" stroke-opacity="0.05"></path>
+<path d="M1222 682H1120V900" stroke-opacity="0.06"></path>
+<path d="M1326 682H1414V900" stroke-opacity="0.05"></path>
+</svg>
+<header style="position: relative; z-index: 1; background: #153d42; border-bottom: 1px solid #1f4b51">
+<div style="max-width: 1120px; margin: 0 auto; padding: 14px 24px; display: flex; align-items: center; justify-content: space-between; gap: 16px">
+<a href="https://controlscx.com" aria-label="ControlsCx home" style="display: flex; align-items: center; gap: 10px; text-decoration: none; min-height: 44px">
+<span style="width: 36px; height: 36px; border-radius: 9px; background: #A3E635; color: #1A2A05; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 16px; letter-spacing: -0.02em">Cx</span>
+<span style="font-size: 21px; letter-spacing: -0.01em; line-height: 1"><span style="color: #ffffff; font-weight: 400">Controls</span><span style="color: #A3E635; font-weight: 800">Cx</span></span>
+</a>
+<span style="font-family: 'IBM Plex Mono', monospace; font-size: 12px; color: #b4c3bf; letter-spacing: 0.04em">controlscx.com</span>
+</div>
+</header>
+<main style="position: relative; z-index: 1; flex: 1 1 auto; width: 100%; max-width: 1120px; margin: 0 auto; box-sizing: border-box; padding: clamp(40px, 7vw, 104px) 24px clamp(48px, 6vw, 88px); display: flex; flex-direction: column; gap: clamp(36px, 5vw, 64px)">
+<div style="display: flex; flex-direction: column; align-items: flex-start; gap: 20px; max-width: 780px">
+<div aria-hidden="true" style="width: 48px; height: 3px; border-radius: 2px; background: #A3E635"></div>
+<h1 style="margin: 0; font-size: clamp(32px, 4.2vw + 12px, 60px); line-height: 1.08; font-weight: 700; letter-spacing: -0.02em; color: #ffffff">Install and checkout tracking for controls contractors.</h1>
+<p style="margin: 0; display: flex; align-items: center; gap: 10px; font-family: Arial, sans-serif; font-size: 15px; color: #b4c3bf"><span aria-hidden="true" style="width: 8px; height: 8px; border-radius: 50%; border: 1.5px solid #b4c3bf; box-sizing: border-box"></span>Our website is in progress.</p>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 12px 20px; margin-top: 8px">
+<a href="https://app.controlscx.com" style="display: inline-flex; align-items: center; gap: 10px; min-height: 48px; padding: 0 22px; box-sizing: border-box; border: 1.5px solid #ffffff; border-radius: 8px; color: #ffffff; text-decoration: none; font-size: 16px; font-weight: 600">Sign in<svg aria-hidden="true" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"></path><path d="M13 6l6 6-6 6"></path></svg></a>
+<span style="font-size: 15px; line-height: 1.5; color: #b4c3bf">Interested? Email <a href="mailto:support@controlscx.com" style="color: #e3ebe8; text-decoration: underline; text-underline-offset: 3px">support@controlscx.com</a> for signup and pricing.</span>
+</div>
+</div>
+<ul style="list-style: none; margin: 0; padding: 28px 0 0; border-top: 1px solid #1f3a3d; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 20px 40px">
+<li style="display: flex; align-items: center; gap: 12px">
+<span aria-hidden="true" style="flex: 0 0 auto; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e3ebe8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6l1.5 1.5L8 5"></path><path d="M4 12l1.5 1.5L8 11"></path><path d="M4 18l1.5 1.5L8 17"></path><path d="M11 6h9"></path><path d="M11 12h9"></path><path d="M11 18h9"></path></svg></span>
+<span style="font-size: 16px; line-height: 1.35; color: #e3ebe8">Installers track progress unit by unit</span>
+</li>
+<li style="display: flex; align-items: center; gap: 12px">
+<span aria-hidden="true" style="flex: 0 0 auto; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e3ebe8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="4" width="14" height="17" rx="2"></rect><path d="M9 4V3h6v1"></path><path d="M8.5 12.5l2.2 2.2 4.8-4.8"></path></svg></span>
+<span style="font-size: 16px; line-height: 1.35; color: #e3ebe8">Point-to-point checkout with photos</span>
+</li>
+<li style="display: flex; align-items: center; gap: 12px">
+<span aria-hidden="true" style="flex: 0 0 auto; width: 24px; height: 24px; display: flex; align-items: center; justify-content: center"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="#e3ebe8" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="12" rx="2"></rect><path d="M9 20h6"></path><path d="M12 16v4"></path><path d="M6.5 12l3-3 2.5 2 4.5-4"></path></svg></span>
+<span style="font-size: 16px; line-height: 1.35; color: #e3ebe8">PMs see progress live</span>
+</li>
+</ul>
+</main>
+<footer style="position: relative; z-index: 1; border-top: 1px solid #1f3a3d; background: #0f191a">
+<div style="max-width: 1120px; margin: 0 auto; padding: 20px 24px; box-sizing: border-box; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px 24px; font-size: 14px; color: #b4c3bf">
+<a href="mailto:support@controlscx.com" style="color: #e3ebe8; text-decoration: underline; text-underline-offset: 3px; min-height: 44px; display: inline-flex; align-items: center">support@controlscx.com</a>
+<span>© 2026 ControlsCx</span>
+</div>
+</footer>
+</div>
 </body>
 </html>
